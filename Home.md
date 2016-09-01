@@ -2,4 +2,11 @@
 ## Links
 Repository with [Rust Resources](https://github.com/ctjhoa/rust-learning)
 
-Video from Alex Crichton (From Rust Core): [Intro to Rust Programming Language](https://youtu.be/agzf6ftEsLU)
+Video from Alex Crichton (From Rust Core) [Intro to Rust Programming Language](https://youtu.be/agzf6ftEsLU):
+
+## Environment
+### Atom Editor
+* Download Atom
+* Install [package language-rust](https://atom.io/packages/atom-language-rust)
+* Install [racer](https://github.com/edubkendo/atom-racer)
+  * You may have linking problems like [this](https://github.com/phildawes/racer/issues/599)
