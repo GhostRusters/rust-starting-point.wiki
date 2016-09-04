@@ -7,6 +7,6 @@ Video from Alex Crichton (From Rust Core) [Intro to Rust Programming Language](h
 ## Environment
 ### Atom Editor
 * [Download Atom](https://atom.io/)
-]* Install [package language-rust](https://atom.io/packages/atom-language-rust)
+* Install [package language-rust](https://atom.io/packages/atom-language-rust)
 * Install [racer](https://github.com/edubkendo/atom-racer)
   * You may have linking problems like [this](https://github.com/phildawes/racer/issues/599)
