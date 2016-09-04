@@ -3,7 +3,7 @@
 Repository with [Rust Resources](https://github.com/ctjhoa/rust-learning)
 
 Videos from Alex Crichton (From Rust Core):
-* [Intro to Rust Programming Language](https://youtu.be/agzf6ftEsLU)0
+* [Intro to Rust Programming Language](https://youtu.be/agzf6ftEsLU)
 * [The Rust Programming Language](https://www.youtube.com/watch?v=d1uraoHM8Gg)
 
 ## Environment
